@@ -10,7 +10,7 @@
 
 ## Live Demo
 
-- **Frontend**: [https://krablab.pl/portalforge/fe/](https://krablab.pl/portalforge/fe/dashboard)
+- **Frontend**: [Live demo](https://krablab.pl/portalforge/fe/auth/login)
 
 ## About
 
