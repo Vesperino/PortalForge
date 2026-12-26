@@ -209,7 +209,7 @@ jobs:
           docker run -d \
             --name portalforge-backend \
             --restart unless-stopped \
-            -p 22022:5000 \
+            -p 127.0.0.1:22022:5000 \
             --env-file ~/portalforge/backend/.env \
             portalforge-backend:latest
 
@@ -494,7 +494,7 @@ Add to workflow:
     docker run -d \
       --name portalforge-backend \
       --restart unless-stopped \
-      -p 22022:5000 \
+      -p 127.0.0.1:22022:5000 \
       --env-file ~/portalforge/backend/.env \
       portalforge-backend:previous
 ```

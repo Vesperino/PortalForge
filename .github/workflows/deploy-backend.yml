@@ -79,7 +79,7 @@ jobs:
           docker run -d \
             --name portalforge-backend \
             --restart unless-stopped \
-            -p 22022:5000 \
+            -p 127.0.0.1:22022:5000 \
             -v ~/portalforge/storage:/app/storage \
             --env-file ~/portalforge/backend/.env \
             portalforge-backend:latest
